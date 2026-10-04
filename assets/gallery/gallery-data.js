@@ -1,10 +1,12 @@
 window.galleryPhotos = {
   recentWork: [
+    // Project 1
     "assets/gallery/recent-work/20260429_093205.jpg",
     "assets/gallery/recent-work/20260429_161135.jpg",
     "assets/gallery/recent-work/20260430_133519.jpg",
     "assets/gallery/recent-work/20260430_162443.jpg",
     "assets/gallery/recent-work/20260501_095200.jpg",
+    // Project 2
     "assets/gallery/recent-work/20260505_085506.jpg",
     "assets/gallery/recent-work/20260506_150235.jpg",
     "assets/gallery/recent-work/20260507_134648.jpg",
@@ -15,6 +17,7 @@ window.galleryPhotos = {
     "assets/gallery/recent-work/20260520_153754.jpg",
     "assets/gallery/recent-work/20260521_112239.jpg",
     "assets/gallery/recent-work/20260522_085348.jpg",
+    // Project 3
     "assets/gallery/recent-work/20260527_090459.jpg",
     "assets/gallery/recent-work/20260527_112521.jpg",
     "assets/gallery/recent-work/20260528_101614.jpg",
@@ -22,6 +25,7 @@ window.galleryPhotos = {
     "assets/gallery/recent-work/20260606_092313.jpg",
     "assets/gallery/recent-work/20260606_115508.jpg",
     "assets/gallery/recent-work/20260606_144416.jpg",
+    // Project 4
     "assets/gallery/recent-work/20260609_094943.jpg",
     "assets/gallery/recent-work/20260609_151149.jpg",
     "assets/gallery/recent-work/20260610_112451.jpg",
@@ -35,15 +39,19 @@ window.galleryPhotos = {
     "assets/gallery/recent-work/20260619_154514.jpg",
     "assets/gallery/recent-work/20260625_085634.jpg",
     "assets/gallery/recent-work/20260626_145845.jpg",
+    // Project 5
     "assets/gallery/recent-work/20260627_174701.jpg",
     "assets/gallery/recent-work/20260627_182631.jpg",
     "assets/gallery/recent-work/20260627_201503.jpg",
+    // Project 6
     "assets/gallery/recent-work/20260701_081757.jpg",
     "assets/gallery/recent-work/20260701_184345.jpg",
     "assets/gallery/recent-work/20260702_090706.jpg",
+    // Project 7
     "assets/gallery/recent-work/20260702_135333.jpg",
     "assets/gallery/recent-work/20260703_090713.jpg",
     "assets/gallery/recent-work/20260703_152700.jpg",
+    // Project 8
     "assets/gallery/recent-work/20260707_082738.jpg",
     "assets/gallery/recent-work/20260707_100142(0).jpg",
     "assets/gallery/recent-work/20260708_162953.jpg",
@@ -51,6 +59,7 @@ window.galleryPhotos = {
     "assets/gallery/recent-work/20260709_102958.jpg",
     "assets/gallery/recent-work/20260709_142656.jpg",
     "assets/gallery/recent-work/20260713_121448.jpg",
+    // Project 9
     "assets/gallery/recent-work/20260721_114119.jpg",
     "assets/gallery/recent-work/20260723_151832.jpg",
     "assets/gallery/recent-work/20260805_172336.jpg",
@@ -60,6 +69,7 @@ window.galleryPhotos = {
     "assets/gallery/recent-work/20260807_173747.jpg",
     "assets/gallery/recent-work/20260807_174000.jpg",
     "assets/gallery/recent-work/20260807_174007.jpg",
+    // Project 10
     "assets/gallery/recent-work/20260813_195337.jpg",
     "assets/gallery/recent-work/20260813_195452.jpg",
     "assets/gallery/recent-work/20260814_132056.jpg",
@@ -70,6 +80,7 @@ window.galleryPhotos = {
     "assets/gallery/recent-work/20260825_143601.jpg",
     "assets/gallery/recent-work/20260826_131245.jpg",
     "assets/gallery/recent-work/20260828_115815.jpg",
+    // Project 11
     "assets/gallery/recent-work/20260904_164752.jpg",
     "assets/gallery/recent-work/20260909_090119.jpg",
     "assets/gallery/recent-work/20260909_145331.jpg",
@@ -83,6 +94,7 @@ window.galleryPhotos = {
     "assets/gallery/recent-work/20260914_132621.jpg",
     "assets/gallery/recent-work/20260914_145727.jpg",
     "assets/gallery/recent-work/20260914_150037.jpg",
+    // Project 12
     "assets/gallery/recent-work/20260921_102807.jpg",
     "assets/gallery/recent-work/20260922_092807.jpg",
     "assets/gallery/recent-work/20260925_151331.jpg",
@@ -90,5 +102,5 @@ window.galleryPhotos = {
     "assets/gallery/recent-work/20260930_112244.jpg",
     "assets/gallery/recent-work/20260930_151856.jpg",
     "assets/gallery/recent-work/20260930_151952.jpg"
-]
+  ]
 };
